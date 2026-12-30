@@ -1,9 +1,144 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scripture &amp; Study</title><style>
-:root{color-scheme:dark;--ink:#edf5ff;--muted:#93a9c8;--line:rgba(182,207,245,.12);--cyan:#75e5ff}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);font:16px Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 78% 3%,rgba(39,105,195,.32),transparent 35%),radial-gradient(ellipse at 4% 35%,rgba(36,82,157,.2),transparent 38%),linear-gradient(145deg,#071327,#0a1d3c 48%,#101f4b);background-attachment:fixed}.shell{width:min(1080px,calc(100% - 40px));margin:auto;padding:54px 0 64px}.eyebrow{color:#a9c1e4;font-size:.73rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.mark{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:9px;border:1px solid #4b92aa;border-radius:9px;color:var(--cyan);background:#173550}h1{margin:20px 0 10px;font:500 clamp(2.5rem,6vw,4.6rem)/1.04 Georgia,serif;letter-spacing:-.045em}h1 span{color:#9ac8ff}.intro{margin:0;color:#a7bad5;line-height:1.7}.overview{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:12px;margin:24px 0 28px}.stat{min-height:94px;padding:17px 19px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(135deg,rgba(26,57,101,.65),rgba(12,30,59,.62))}.label{color:#91a8c9;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.value{margin-top:9px;font-size:1.42rem;font-weight:650}.stat:first-child .value{color:var(--cyan)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:12px}.toolbar h2{margin:0;font:500 1.35rem Georgia,serif}.search{width:min(270px,48vw);padding:10px 13px;color:var(--ink);background:#08172e;border:1px solid #263b5a;border-radius:10px;font:inherit;font-size:.84rem;outline:none}.search:focus{border-color:var(--cyan)}.search::placeholder{color:#7389aa}.table-wrap{overflow:hidden;border:1px solid rgba(174,201,238,.15);border-radius:17px;background:rgba(11,29,58,.76);box-shadow:0 24px 70px #0003}table{width:100%;border-collapse:collapse;text-align:left}th{padding:14px 20px;color:#8fa7c9;border-bottom:1px solid var(--line);background:#ffffff08;font-size:.67rem;letter-spacing:.12em;text-transform:uppercase}td{padding:14px 20px;border-bottom:1px solid #b6cff512;font-size:.9rem}tbody tr:last-child td{border:0}tbody tr:hover{background:#68a1ef12}.number{width:72px;color:#718aaa;font-size:.78rem;font-variant-numeric:tabular-nums}.lesson{color:#e8f1ff;font-weight:560}a{color:#a9d7ff;text-decoration:none;border-bottom:1px solid #a9d7ff47}a:hover{color:var(--cyan);border-color:var(--cyan)}.badge{display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid;border-radius:999px;font-size:.69rem;font-weight:650}.badge:before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}.tool{color:#89caff;border-color:#69b8ff3b;background:#398fdd1a}.study{color:#d1aaff;border-color:#bd87ff3b;background:#985bdb1c}.date{color:#b4c4da;white-space:nowrap}.week{color:#8ca5c7;font-size:.8rem}.week-pill{display:inline-grid;place-items:center;width:25px;height:25px;border:1px solid #75e5ff33;border-radius:8px;color:#aeeeff;background:#45aace17;font-weight:650}.empty{display:none;padding:30px;text-align:center;color:var(--muted)}footer{display:flex;justify-content:space-between;padding:16px 4px 0;color:#7289aa;font-size:.75rem}@media(max-width:680px){.shell{width:calc(100% - 28px);padding-top:34px}.overview{grid-template-columns:repeat(3,1fr);gap:8px}.stat{min-height:78px;padding:13px}.stat:first-child{grid-column:1/-1;min-height:70px}.value{font-size:1.2rem}.label{font-size:.62rem}.table-wrap{overflow-x:auto}table{min-width:570px}th,td{padding:13px 14px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style></head><body><main class="shell"><header><div class="eyebrow"><span class="mark">✦</span>Personal learning path</div><h1>Scripture &amp; <span>Study</span></h1><p class="intro">A thoughtful rhythm of study and discovery. Keep your resources close and your next lesson in view.</p></header><section class="overview" aria-label="Study plan overview"><div class="stat"><div class="label">Learning journey</div><div class="value">10 weeks <small>· 20 lessons</small></div></div><div class="stat"><div class="label">Study lessons</div><div class="value">6</div></div><div class="stat"><div class="label">Tools</div><div class="value">14</div></div><div class="stat"><div class="label">Final milestone</div><div class="value">Week 10</div></div></section><div class="toolbar"><h2>Lesson schedule</h2><input class="search" id="filter" type="search" placeholder="Find a lesson…" aria-label="Find a lesson"></div><section class="table-wrap" aria-label="Lesson schedule"><table><thead><tr><th>No.</th><th>Lesson</th><th>Type</th><th>Date</th><th>Week</th></tr></thead><tbody id="lessons">
-<tr><td class="number">01</td><td class="lesson"><a href="https://my-blue-ocean.github.io/lesson/" target="_blank" rel="noopener">Perry</a></td><td><span class="badge tool">Tool</span></td><td class="date">Dec 22, 2026</td><td class="week"><span class="week-pill">1</span></td></tr>
-<tr><td class="number">02</td><td class="lesson">Inductive</td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">03</td><td class="lesson">Topical</td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">04</td><td class="lesson"><a href="https://www.biblegateway.com/" target="_blank" rel="noopener">BibleGateway</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">05</td><td class="lesson">Hebrews 12</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week">—</td></tr>
-<tr><td class="number">06</td><td class="lesson"><a href="https://my-blue-ocean.github.io/bs.lesson/" target="_blank" rel="noopener">bs.lesson</a></td><td><span class="badge tool">Tool</span></td><td class="date">Dec 29, 2026</td><td class="week"><span class="week-pill">2</span></td></tr><tr><td class="number">07</td><td class="lesson"><a href="https://www.biblegateway.com/" target="_blank" rel="noopener">BibleGateway</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">08</td><td class="lesson">James 1</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">09</td><td class="lesson">Hebrews 11</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week">—</td></tr>
-<tr><td class="number">10</td><td class="lesson"><a href="https://my-blue-ocean.github.io/ai.website/" target="_blank" rel="noopener">Website</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week"><span class="week-pill">3</span></td></tr><tr><td class="number">11</td><td class="lesson"><a href="https://my-blue-ocean.github.io/github.guide/" target="_blank" rel="noopener">GitHub</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week"><span class="week-pill">4</span></td></tr><tr><td class="number">12</td><td class="lesson"><a href="https://my-blue-ocean.github.io/antigravity.guide/" target="_blank" rel="noopener">AntiGravity</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week"><span class="week-pill">5</span></td></tr><tr><td class="number">13</td><td class="lesson"><a href="https://my-blue-ocean.github.io/github.pages/" target="_blank" rel="noopener">GitHub Pages</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week"><span class="week-pill">6</span></td></tr><tr><td class="number">14</td><td class="lesson"><a href="https://app.logos.com/" target="_blank" rel="noopener">Logos</a></td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week"><span class="week-pill">7</span></td></tr>
-<tr><td class="number">15</td><td class="lesson">Factbook</td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">16</td><td class="lesson">FSB</td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">17</td><td class="lesson">LBD</td><td><span class="badge tool">Tool</span></td><td class="date">—</td><td class="week">—</td></tr><tr><td class="number">18</td><td class="lesson">Forgiveness</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week"><span class="week-pill">8</span></td></tr><tr><td class="number">19</td><td class="lesson">Wisdom</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week"><span class="week-pill">9</span></td></tr><tr><td class="number">20</td><td class="lesson">Matthew 7</td><td><span class="badge study">Study</span></td><td class="date">—</td><td class="week"><span class="week-pill">10</span></td></tr>
-</tbody></table><div id="empty" class="empty">No lessons match that search.</div></section><footer><span>One lesson at a time.</span><span>20 lessons · 10 weeks</span></footer></main><script>const input=document.querySelector('#filter'),rows=[...document.querySelectorAll('#lessons tr')],empty=document.querySelector('#empty');input.addEventListener('input',()=>{let count=0;const q=input.value.trim().toLowerCase();rows.forEach(row=>{const show=row.textContent.toLowerCase().includes(q);row.hidden=!show;if(show)count++});empty.style.display=count?'none':'block'});</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152d">
+  <meta name="description" content="A calm, organized Bible study learning path and resource library.">
+  <title>Study Path — Bible Study &amp; Tools</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #eef5ff;
+      --muted: #9bb0cf;
+      --line: rgba(169, 195, 239, .13);
+      --panel: rgba(13, 32, 65, .72);
+      --blue: #83baff;
+      --mint: #7be0d1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(ellipse at 12% 0%, rgba(45, 102, 190, .3), transparent 42%),
+                  radial-gradient(ellipse at 90% 18%, rgba(26, 92, 131, .22), transparent 38%),
+                  linear-gradient(145deg, #07152d 0%, #0a1d3b 48%, #08152e 100%);
+    }
+    body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.16;
+      background-image: radial-gradient(rgba(220,235,255,.32) .6px, transparent .6px); background-size:25px 25px; }
+    .shell { position:relative; width:min(1120px, calc(100% - 40px)); margin:0 auto; padding:68px 0 60px; }
+    .eyebrow { display:flex; align-items:center; gap:10px; color:#a9c9f2; text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:750; }
+    .eyebrow::before { content:""; width:25px; height:1px; background:var(--mint); }
+    h1 { margin:18px 0 10px; font-size:clamp(2.5rem, 6vw, 4.6rem); letter-spacing:-.065em; line-height:.98; font-weight:760; }
+    h1 span { color:#9ac8ff; }
+    .intro { color:var(--muted); font-size:1.05rem; line-height:1.7; max-width:620px; margin:18px 0 32px; }
+    .stats { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:30px; }
+    .stat { border:1px solid var(--line); background:rgba(13,32,65,.48); border-radius:14px; padding:12px 16px; min-width:126px; }
+    .stat strong { display:block; font-size:1.05rem; letter-spacing:-.02em; }
+    .stat span { color:var(--muted); font-size:.75rem; margin-top:3px; display:block; }
+    .panel { border:1px solid rgba(169,195,239,.17); background:var(--panel); backdrop-filter:blur(18px); border-radius:22px; overflow:hidden; box-shadow:0 24px 70px rgba(0,0,0,.24); }
+    .panel-head { padding:22px 25px; display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid var(--line); }
+    .panel-title { font-size:1rem; font-weight:700; }
+    .panel-subtitle { color:var(--muted); font-size:.78rem; margin-top:4px; }
+    .controls { display:flex; gap:9px; align-items:center; }
+    .search { width:210px; border:1px solid var(--line); background:rgba(5,17,38,.6); color:var(--ink); border-radius:10px; padding:10px 12px; outline:none; font:inherit; font-size:.82rem; }
+    .search:focus { border-color:rgba(131,186,255,.65); box-shadow:0 0 0 3px rgba(131,186,255,.1); }
+    .filter { border:1px solid var(--line); background:#10274b; color:#c8dcfa; padding:10px 12px; border-radius:10px; font:inherit; font-size:.8rem; cursor:pointer; }
+    .table-wrap { overflow-x:auto; }
+    table { border-collapse:collapse; width:100%; min-width:680px; }
+    th { color:#839bbb; text-align:left; font-size:.68rem; letter-spacing:.12em; text-transform:uppercase; font-weight:700; padding:14px 18px; border-bottom:1px solid var(--line); }
+    td { padding:13px 18px; border-bottom:1px solid rgba(169,195,239,.075); font-size:.88rem; }
+    tbody tr { transition:background .18s ease; }
+    tbody tr:hover { background:rgba(132,177,244,.065); }
+    tbody tr:last-child td { border-bottom:0; }
+    th:first-child, td:first-child { padding-left:25px; width:70px; }
+    .num { color:#7890b4; font-variant-numeric:tabular-nums; font-size:.78rem; }
+    .lesson a { color:#dceaff; text-decoration:none; border-bottom:1px solid rgba(131,186,255,.34); transition:color .15s,border-color .15s; }
+    .lesson a:hover { color:#9ccaff; border-color:#9ccaff; }
+    .tag { display:inline-flex; align-items:center; border-radius:999px; padding:5px 9px; font-size:.69rem; font-weight:700; letter-spacing:.015em; }
+    .tag.tool { color:#9dc8ff; background:rgba(69,132,220,.15); border:1px solid rgba(103,164,249,.16); }
+    .tag.study { color:#8ce1d2; background:rgba(54,156,141,.13); border:1px solid rgba(101,218,198,.15); }
+    .date { color:#b6c6dd; font-size:.8rem; font-variant-numeric:tabular-nums; }
+    .week { display:inline-grid; place-items:center; width:27px; height:27px; border-radius:8px; background:rgba(127,163,216,.1); color:#a8c5ed; font-size:.75rem; font-weight:700; }
+    .empty { display:none; text-align:center; padding:35px; color:var(--muted); }
+    footer { display:flex; justify-content:space-between; gap:12px; color:#7085a6; font-size:.73rem; margin:17px 4px 0; }
+    @media (max-width:650px) {
+      .shell { width:min(100% - 24px, 1120px); padding-top:42px; }
+      .panel-head { align-items:flex-start; flex-direction:column; padding:19px; }
+      .controls { width:100%; } .search { flex:1; width:100%; min-width:0; }
+      th { padding:12px; } td { padding:12px; } th:first-child,td:first-child { padding-left:17px; }
+      footer { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="eyebrow">A guided learning path</div>
+    <h1>Study <span>Path</span></h1>
+    <p class="intro">A thoughtful rhythm of study and practical tools for exploring Scripture, building context, and growing in wisdom.</p>
+    <section class="stats" aria-label="Study path summary">
+      <div class="stat"><strong>21</strong><span>Lessons &amp; resources</span></div>
+      <div class="stat"><strong>11 weeks</strong><span>Learning path</span></div>
+      <div class="stat"><strong>2 tracks</strong><span>Tools + study</span></div>
+    </section>
+    <section class="panel" aria-label="Lesson library">
+      <div class="panel-head">
+        <div><div class="panel-title">Lesson library</div><div class="panel-subtitle">Your resources, in learning order</div></div>
+        <div class="controls">
+          <input class="search" id="search" type="search" placeholder="Find a lesson…" aria-label="Search lessons">
+          <select class="filter" id="filter" aria-label="Filter by type"><option value="all">All types</option><option value="Tool">Tools</option><option value="Study">Studies</option></select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Lesson</th><th>Type</th><th>Date</th><th>Week</th></tr></thead>
+          <tbody id="lessons">
+            <tr data-type="Tool"><td class="num">01</td><td class="lesson"><a href="https://my-blue-ocean.github.io/lesson/" target="_blank" rel="noopener noreferrer">Perry</a></td><td><span class="tag tool">Tool</span></td><td class="date">12/22/26</td><td><span class="week">1</span></td></tr>
+            <tr data-type="Tool"><td class="num">02</td><td class="lesson">Inductive</td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">03</td><td class="lesson">Topical</td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">04</td><td class="lesson"><a href="https://www.biblegateway.com/" target="_blank" rel="noopener noreferrer">BibleGateway</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Study"><td class="num">05</td><td class="lesson">Hebrews 12</td><td><span class="tag study">Study</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">06</td><td class="lesson"><a href="https://my-blue-ocean.github.io/bs.lesson/" target="_blank" rel="noopener noreferrer">bs.lesson</a></td><td><span class="tag tool">Tool</span></td><td class="date">12/29/26</td><td><span class="week">2</span></td></tr>
+            <tr data-type="Tool"><td class="num">07</td><td class="lesson"><a href="https://www.biblegateway.com/" target="_blank" rel="noopener noreferrer">BibleGateway</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Study"><td class="num">08</td><td class="lesson">James 1</td><td><span class="tag study">Study</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Study"><td class="num">09</td><td class="lesson">Hebrews 11</td><td><span class="tag study">Study</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">10</td><td class="lesson"><a href="https://my-blue-ocean.github.io/bs.topical/" target="_blank" rel="noopener noreferrer">bs.topical</a></td><td><span class="tag tool">Tool</span></td><td class="date">1/5/27</td><td><span class="week">3</span></td></tr>
+            <tr data-type="Tool"><td class="num">11</td><td class="lesson">Factbook</td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">12</td><td class="lesson">FSB</td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Tool"><td class="num">13</td><td class="lesson">LBD</td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td>—</td></tr>
+            <tr data-type="Study"><td class="num">14</td><td class="lesson">Forgiveness</td><td><span class="tag study">Study</span></td><td class="date">—</td><td><span class="week">4</span></td></tr>
+            <tr data-type="Study"><td class="num">15</td><td class="lesson">Wisdom</td><td><span class="tag study">Study</span></td><td class="date">—</td><td><span class="week">5</span></td></tr>
+            <tr data-type="Tool"><td class="num">16</td><td class="lesson"><a href="https://my-blue-ocean.github.io/bs.bible.hub/" target="_blank" rel="noopener noreferrer">bs.bible.hub</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">6</span></td></tr>
+            <tr data-type="Tool"><td class="num">17</td><td class="lesson"><a href="https://my-blue-ocean.github.io/gemini.guide/" target="_blank" rel="noopener noreferrer">Gemini</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">7</span></td></tr>
+            <tr data-type="Tool"><td class="num">18</td><td class="lesson"><a href="https://my-blue-ocean.github.io/ai.website/" target="_blank" rel="noopener noreferrer">Website</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">8</span></td></tr>
+            <tr data-type="Tool"><td class="num">19</td><td class="lesson"><a href="https://my-blue-ocean.github.io/github.guide/" target="_blank" rel="noopener noreferrer">GitHub</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">9</span></td></tr>
+            <tr data-type="Tool"><td class="num">20</td><td class="lesson"><a href="https://my-blue-ocean.github.io/antigravity.guide/" target="_blank" rel="noopener noreferrer">AntiGravity</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">10</span></td></tr>
+            <tr data-type="Tool"><td class="num">21</td><td class="lesson"><a href="https://my-blue-ocean.github.io/github.pages/" target="_blank" rel="noopener noreferrer">GitHub Pages</a></td><td><span class="tag tool">Tool</span></td><td class="date">—</td><td><span class="week">11</span></td></tr>
+          </tbody>
+        </table>
+        <div class="empty" id="empty">No lessons match your search.</div>
+      </div>
+    </section>
+    <footer><span>Scripture study, one step at a time.</span><span>21 entries · 11 weeks</span></footer>
+  </main>
+  <script>
+    const search = document.getElementById('search');
+    const filter = document.getElementById('filter');
+    const rows = [...document.querySelectorAll('#lessons tr')];
+    const empty = document.getElementById('empty');
+    function updateRows() {
+      const query = search.value.trim().toLowerCase();
+      let visible = 0;
+      rows.forEach(row => {
+        const matchesText = row.textContent.toLowerCase().includes(query);
+        const matchesType = filter.value === 'all' || row.dataset.type === filter.value;
+        row.hidden = !(matchesText && matchesType);
+        if (!row.hidden) visible++;
+      });
+      empty.style.display = visible ? 'none' : 'block';
+    }
+    search.addEventListener('input', updateRows);
+    filter.addEventListener('change', updateRows);
+  </script>
+</body>
+</html>
